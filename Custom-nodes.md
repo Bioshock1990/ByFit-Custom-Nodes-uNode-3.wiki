@@ -24,7 +24,7 @@ Useful for:
 
 ## 🖼️ Example
 
-<img src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" alt="Unity screenshot" width="600" />
+<img src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" alt="Unity screenshot" width="1000" />
 
 
 
