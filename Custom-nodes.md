@@ -24,7 +24,8 @@ Useful for:
 
 ## 🖼️ Example
 
-<img width="1431" height="794" alt="Unity_v6VL8LVf87" src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" />
+<img src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" alt="Unity screenshot" width="600" />
+
 
 
 In this example, there's a **20% chance** to run the logic connected to the output.
