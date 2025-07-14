@@ -12,7 +12,3 @@ Each node has its own page with a description, usage example, and tips for integ
 - Each page includes a short overview, a usage example (often with screenshots), and suggestions for practical use
 
 More nodes and pages will be added as the collection grows.
-
----
-
-Made with 💡 by **ByFit**
