@@ -12,7 +12,7 @@ Useful for random events, chance-based logic, and branching.
 
 ## Example
 
-<img src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" alt="ChanceFlow example" width="600" />
+<img src="https://github.com/user-attachments/assets/6f942e05-b82c-4b4e-a2bc-bb13dddb84aa" alt="ChanceFlow example" width="1000" />
 
 ---
 
