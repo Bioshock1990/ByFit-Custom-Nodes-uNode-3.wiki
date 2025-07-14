@@ -30,7 +30,7 @@ The custom nodes will be available under the category **ByFit Custom nodes** in 
 
 - Requires **Unity 2022.3.1f1** or newer.  
 - Make sure you have the **uNode 3** plugin installed.  
-- If you encounter any issues during import or usage, check the [FAQ](FAQ) page or open an issue on GitHub.
+- If you encounter any issues during import or usage, open an issue on GitHub.
 
 ---
 
